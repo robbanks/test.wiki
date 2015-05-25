@@ -1,5 +1,8 @@
 Welcome to the test wiki!
 
+</p>
+</div>
+</div>
 <a href="http://www.google.com" onafterprint="alert('hallo')"></a>
 <SCRIPT >
 alert("Hallo");
