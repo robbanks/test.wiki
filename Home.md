@@ -1,6 +1,6 @@
 Welcome to the test wiki!
 
-</p>
+</P  >
 </div>
 </div>
 <a href="http://www.google.com" onafterprint="alert('hallo')"></a>
