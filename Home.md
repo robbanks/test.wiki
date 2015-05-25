@@ -3,7 +3,7 @@ Welcome to the test wiki!
 </P  >
 </div>
 </div>
-<a href="http://www.google.com" onafterprint="alert('hallo')" id="123"></a>
+<a href="http://www.google.com" id="123" class="heyho"></a>
 <SCRIPT >
 alert("Hallo");
 </script>
