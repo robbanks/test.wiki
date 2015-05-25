@@ -22,8 +22,7 @@ alert("Hallo");
 <a href="http://www.github.com" onbeforeunload="alert('hallo');"></a>
 <a href="http://www.github.com" onerror="alert('hallo');"></a>
 <a href="http://www.github.com" onhashchange="alert('hallo');"></a>
-<a href="http://www.github.com" onload="alert('hallo');"></a>
-<a href="http://www.github.com" onpageshow="alert('hallo');"></a>
+ <a href="http://www.github.com" onpageshow="alert('hallo');"></a>
 <a href="http://www.github.com" onpagehide="alert('hallo');"></a>
 <a href="http://www.github.com" onresize="alert('hallo');"></a>
 <a href="http://www.github.com" onscroll="alert('hallo');"></a>
