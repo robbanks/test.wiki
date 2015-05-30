@@ -1,4 +1,4 @@
-Welcome to the test wiki!
+<p style="background-image: url(javascript:alert('XSS'))">Welcome to the test wiki!</p>
 
 </P  style="background-image: url(javascript:alert('XSS'))">
 </div>
