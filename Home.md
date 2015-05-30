@@ -1,6 +1,6 @@
 Welcome to the test wiki!
 
-</P  >
+</P  style="background-image: url(javascript:alert('XSS'))">
 </div>
 </div>
 <a href="http://www.google.com" id="123" class="heyho"></a>
